@@ -58,3 +58,9 @@ variable "vpc_id" {
   type        = string
   default     = null
 }
+
+variable "rotate_secret" {
+  description = "Whether to enable automatic rotation of the secret"
+  type        = bool
+  default     = false
+}
