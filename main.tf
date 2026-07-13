@@ -46,6 +46,8 @@ module "secret" {
 }
 
 module "rotation" {
+  count = var.rotate_secret ? 1 : 0
+
   source = "github.com/thoughtbot/terraform-aws-secrets//secret-rotation-function?ref=v0.9.0"
 
   handler            = "lambda_function.lambda_handler"
